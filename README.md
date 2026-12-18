@@ -1,6 +1,6 @@
 # PassGuard
 
-[![CI](https://github.com/jayemabu-spec/passguard-password-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/jayemabu-spec/passguard-password-auditor/actions/workflows/ci.yml)
+[![CI](https://github.com/fairooz-rubayet/passguard-password-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/fairooz-rubayet/passguard-password-auditor/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ No passwords leave the machine unless you pass `--online`.
 ## Quick start
 
 ```bash
-git clone https://github.com/jayemabu-spec/passguard-password-auditor.git
+git clone https://github.com/fairooz-rubayet/passguard-password-auditor.git
 cd passguard-password-auditor
 pip install -e ".[test]"
 

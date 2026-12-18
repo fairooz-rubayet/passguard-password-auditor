@@ -9,7 +9,7 @@ description = "Password strength auditing, breach-hash range checks and secure g
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "jayemabu-spec" }]
+authors = [{ name = "fairooz-rubayet" }]
 keywords = ["security", "defensive", "auditing"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -27,8 +27,8 @@ test = ["pytest>=7.0"]
 passguard = "passguard.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/jayemabu-spec/passguard-password-auditor"
-Repository = "https://github.com/jayemabu-spec/passguard-password-auditor"
+Homepage = "https://github.com/fairooz-rubayet/passguard-password-auditor"
+Repository = "https://github.com/fairooz-rubayet/passguard-password-auditor"
 
 [tool.setuptools.packages.find]
 where = ["src"]
