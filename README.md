@@ -4,7 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**Password strength auditing with transparent entropy maths** — character-pool
+**Password strength auditing with transparent entropy maths**, character-pool
 scoring with explicit penalties for common passwords, dictionary words,
 repeats, sequences and years; HIBP-style k-anonymity breach range checks
 (local corpus or online by prefix only); and a `secrets`-based generator.
@@ -47,7 +47,7 @@ flowchart LR
 
 Scoring bands (adjusted bits): `<28` very weak · `<36` weak · `<50` fair ·
 `<75` strong · `≥75` excellent. The estimator is deliberately simple and
-inspectable — see `src/passguard/core.py` for every penalty.
+inspectable, see `src/passguard/core.py` for every penalty.
 
 ## Demo output
 
